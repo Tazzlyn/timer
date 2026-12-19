@@ -1,1 +1,12 @@
+#cubing_nav_bar{
+  line-height: 0px;
+  margin-top: 0px;
+}
 
+#cubing_nav_bar > img, #cubing_nav_bar > a > img {
+vertical-align: bottom;
+margin: 10px;
+width: 50px;
+height: auto;
+cursor: pointer;
+}
